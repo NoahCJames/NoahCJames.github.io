@@ -12,10 +12,12 @@ function Projects() {
     {
       title: "PitchVision",
       date: "In Development",
-      tech: ["Python", "YOLO", "ByteTrack", "Computer Vision", "OpenCV"],
+      tech: ["React", "Python", "YOLO", "ByteTrack", "Computer Vision", "OpenCV"],
       description: "A computer vision framework for automated match analysis, player tracking, and spatial pitch mapping.",
       longDescription: "PitchVision is an advanced sports analytics platform designed to analyze soccer match footage in real time. Built with Python, it leverages YOLO object detection models alongside ByteTrack for high-precision player, referee, and ball tracking. The system translates raw video feeds into actionable metrics by performing pitch mapping and geometric transformations to calculate spatial analytics and expected pass completion probabilities.",
+      image: process.env.PUBLIC_URL + "/PitchVision.png",
       links: [
+        { text: "Preview!", url: "https://pitchvision-web.vercel.app/" },
         { text: "GitHub Repository", url: "https://github.com/rhit-jamesnc/PitchVision" }
       ]
     },
